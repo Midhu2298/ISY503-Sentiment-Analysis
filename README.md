@@ -30,3 +30,5 @@ Final test accuracy: 82.46%
 ## Dataset
 Multi-Domain Sentiment Dataset (Blitzer, Dredze and Pereira, 2007)
 http://www.cs.jhu.edu/~mdredze/datasets/sentiment/
+
+Contribution by Kevin Mugambi: presentation of results, live demo, and conclusion sections 
